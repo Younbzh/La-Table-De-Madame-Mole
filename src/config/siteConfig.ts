@@ -1,70 +1,117 @@
 export const siteConfig = {
-  name: "Tizh Breizh",
-  tagline: "Galettes & Crêpes artisanales · Produits locaux",
-  description: "Food truck artisanal de crêpes et galettes aux produits locaux, sillonnant les communes autour de Redon en Loire-Atlantique et Ille-et-Vilaine.",
+  name: "La Table de Madame Molé",
+  tagline: "Cuisine fraîche du midi · Plescop, Morbihan",
+  description:
+    "Restaurant de cuisine fraîche et conviviale à Plescop, zone Atlanparc. Menu du midi à 19,90 €, ardoise renouvelée chaque jour. Privatisation possible le soir et le week-end.",
 
   contact: {
-    phone: "06 04 48 17 25",
-    email: "tizh-breizh@outlook.fr",
-    facebook: "https://www.facebook.com/people/Tizh-Breizh/61581677872594/",
+    phone: "09 87 78 17 44",
+    address: "4 rue Camille-Claudel",
+    city: "Plescop (Morbihan)",
+    zone: "Zone Atlanparc",
+    fullAddress: "4, rue Camille-Claudel, Zone Atlanparc, Plescop, 56890",
   },
 
-  founder: {
-    name: "Florian Bodin",
-    origin: "Sainte-Marie (44)",
-    previousJob: "Mécanicien de précision chez BIC, Redon – 4 ans",
-    training: "Atelier de la crêpe, Saint-Malo – CQP (Certificat de Qualification Professionnelle)",
-    quote: "Ma belle-famille avait l'habitude de cuisiner des galettes et des crêpes. J'ai eu envie d'apprendre.",
-    launch: "Lancement en octobre 2025",
+  owners: {
+    names: "Klervi & Bruno Allain",
+    story:
+      "Après une quinzaine d'années passées aux Antilles, Klervi et Bruno Allain sont revenus s'installer en Bretagne. En mars 2026, ils ont repris La Table de Madame Molé avec une envie simple : continuer à faire plaisir.",
+    quote: "On aime faire plaisir, proposer de belles assiettes, avec du goût.",
+    reprise: "Reprise en mars 2026",
+  },
+
+  chef: {
+    name: "Mickaël Vallée",
+    background: "Ancien chef propriétaire du restaurant Le Tournesol, à Meucon",
+    duo: "Bruno travaille le salé, Mickaël les desserts — de vrais desserts maison.",
   },
 
   formule: {
-    name: "Formule Breizh",
-    price: "10€",
-    includes: ["1 Galette", "1 Crêpe", "1 Boisson"],
+    name: "Menu du midi",
+    price: "19,90 €",
+    includes: ["1 Entrée", "1 Plat", "1 Dessert"],
+    details: "2 entrées, viande ou poisson, desserts maison au choix",
+    note: "Du lundi au vendredi · Sur place ou à emporter",
   },
 
   schedule: [
-    { day: "Mardi",   time: "Soir",          location: "Avessac",                   dept: "44" },
-    { day: "Mercredi",time: "Journée",        location: "Renac",                     dept: "35" },
-    { day: "Jeudi",   time: "17h30 – 21h00", location: "Massérac · Sous les halles", dept: "44" },
-    { day: "Vendredi",time: "Midi",           location: "Redon · Paul & Joseph",     dept: "35" },
-    { day: "Vendredi",time: "Soir",           location: "Sainte-Marie",              dept: "44" },
-    { day: "Samedi",  time: "Midi & Soir",    location: "Redon",                     dept: "35" },
+    { day: "Lundi",    time: "12h00 – 14h00", open: true  },
+    { day: "Mardi",    time: "12h00 – 14h00", open: true  },
+    { day: "Mercredi", time: "12h00 – 14h00", open: true  },
+    { day: "Jeudi",    time: "12h00 – 14h00", open: true  },
+    { day: "Vendredi", time: "12h00 – 14h00", open: true  },
+    { day: "Samedi",   time: "Fermé",          open: false },
+    { day: "Dimanche", time: "Fermé",          open: false },
   ],
 
-  mascotte: {
-    name: "Loka",
-    description:
-      "Bonjour à tous, moi je m'appelle Loka et de temps en temps j'ai le droit de déguster de bonnes crêpes et galettes ! N'hésitez pas à passer chez Tizh Breizh, vous aurez peut-être l'occasion de me croiser.",
+  privatisation: {
+    capacity: 80,
+    details: "Jusqu'à 80 personnes assises, davantage en format buffet",
+    services: "Menus sur mesure · De l'apéritif au café",
+    atmosphere: "Les gens se sentent un peu comme chez eux",
+    events: [
+      "Repas de fin d'année",
+      "Anniversaires",
+      "Afterworks à thème",
+      "Réceptions & buffets",
+    ],
+    note: "Le soir et le week-end sur demande",
   },
+
+  reviews: [
+    {
+      author: "Jérôme L.",
+      date: "Décembre 2024",
+      context: "Repas de fin d'année – 33 collègues",
+      rating: 5,
+      text: "Un grand merci à toute l'équipe. De grands sourires pour nous accueillir, de très belles tables, un service mené à la baguette. Tous les plats arrivent chauds, sont très copieux et goûteux. L'équipe est aux petits oignons avec les clients. Nous avons passé un excellent moment.",
+    },
+    {
+      author: "Annie P.",
+      date: "Octobre 2024",
+      context: "Soirée en famille",
+      rating: 5,
+      text: "Nous avons passé une excellente soirée. Accueil très chaleureux. Mets succulents. Service parfait. Tout le monde est ravi.",
+    },
+    {
+      author: "Guénhaël P.",
+      date: "Octobre 2024",
+      context: "Anniversaire en famille",
+      rating: 5,
+      text: "Superbe soirée d'anniversaire. Chef au top. Mets excellents, accueil très chaleureux. Personnel très agréable, service parfait. À renouveler. Vous pouvez y aller les yeux fermés.",
+    },
+  ],
 
   values: [
     {
-      title: "Produits locaux",
-      description: "Florian sélectionne ses ingrédients chez des producteurs de la région.",
+      title: "Produits frais",
+      description:
+        "Ardoise renouvelée chaque jour avec le maximum de produits frais du marché.",
       icon: "leaf",
     },
     {
-      title: "Savoir-faire certifié",
-      description: "Formé à l'Atelier de la crêpe de Saint-Malo, CQP en poche.",
+      title: "Fait maison",
+      description:
+        "De vrais desserts maison, une cuisine sincère et généreuse à chaque service.",
+      icon: "check",
+    },
+    {
+      title: "Belles assiettes",
+      description:
+        "Des plats copieux et goûteux, pour que chaque repas soit un vrai plaisir.",
       icon: "star",
     },
     {
       title: "Convivialité",
-      description: "Un food truck chaleureux, une ambiance simple et authentique.",
+      description:
+        "Un accueil chaleureux, une ambiance « comme chez soi », un service aux petits oignons.",
       icon: "heart",
-    },
-    {
-      title: "Recettes maîtrisées",
-      description: "Des galettes et crêpes préparées avec soin, chaque semaine.",
-      icon: "check",
     },
   ],
 
   seo: {
-    title: "Tizh Breizh | Food Truck Crêpes & Galettes – Redon, Loire-Atlantique",
+    title: "La Table de Madame Molé | Restaurant Plescop – Menu midi 19,90 €",
     description:
-      "Food truck Tizh Breizh : galettes et crêpes artisanales aux produits locaux autour de Redon. Formule Breizh à 10€. Florian Bodin, crêpier certifié.",
+      "Restaurant La Table de Madame Molé à Plescop (Morbihan). Cuisine fraîche, ardoise du jour, menu midi à 19,90 €. Sur place ou à emporter du lundi au vendredi. Privatisation possible.",
   },
 };
